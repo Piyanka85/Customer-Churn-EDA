@@ -32,19 +32,23 @@ IBM Telco Customer Churn Dataset.
 
 ## Author
 BTech CSE – AIML Student
+
 ## Project Visualizations
 
 ### Customer Churn Distribution
-![Churn Distribution](images/churn_distribution.png)
+![Churn Distribution](distribution.png)
 
 ### Gender-wise Churn
-![Gender Churn](images/gender_churn.png)
+![Gender Churn](Gender%20wise%20customer%20churn.png)
 
 ### Tenure-wise Churn
-![Tenure Churn](images/tenure_churn.png)
+![Tenure Churn](tenure.png)
 
 ### Contract-wise Churn
-![Contract Churn](images/contract_churn.png)
+![Contract Churn](contract%20type.png)
 
 ### Payment Method-wise Churn
-![Payment Churn](images/payment_churn.png)
+![Payment Churn](Payment%20method.png)
+
+### Average Monthly Charges by Churn
+![Monthly Charges](status.png)
